@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0414-third-maximum-number) |
 | [1051-height-checker](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1051-height-checker) |
 | [1089-duplicate-zeros](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1089-duplicate-zeros) |
+| [1122-relative-sort-array](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1122-relative-sort-array) |
 | [2678-number-of-senior-citizens](https://github.com/Ohil09/LeetCodeSolutions/tree/master/2678-number-of-senior-citizens) |
 ## Hash Table
 |  |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0350-intersection-of-two-arrays-ii) |
+| [1122-relative-sort-array](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1122-relative-sort-array) |
 ## Linked List
 |  |
 | ------- |
@@ -155,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0414-third-maximum-number) |
 | [1051-height-checker](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1051-height-checker) |
+| [1122-relative-sort-array](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1122-relative-sort-array) |
 ## Stack
 |  |
 | ------- |
@@ -207,8 +210,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1051-height-checker) |
+| [1122-relative-sort-array](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1122-relative-sort-array) |
 ## Bubble Sort
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1051-height-checker) |
+| [1122-relative-sort-array](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1122-relative-sort-array) |
+## Quicksort
+|  |
+| ------- |
+| [1122-relative-sort-array](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1122-relative-sort-array) |
 <!---LeetCode Topics End-->
