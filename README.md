@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0414-third-maximum-number) |
+| [0561-array-partition](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0561-array-partition) |
 | [1051-height-checker](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1051-height-checker) |
 | [1089-duplicate-zeros](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1089-duplicate-zeros) |
 | [1122-relative-sort-array](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1122-relative-sort-array) |
@@ -169,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0414-third-maximum-number) |
+| [0561-array-partition](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0561-array-partition) |
 | [1051-height-checker](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1122-relative-sort-array) |
 ## Stack
@@ -226,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting Sort
 |  |
 | ------- |
+| [0561-array-partition](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0561-array-partition) |
 | [1051-height-checker](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1122-relative-sort-array) |
 ## Bubble Sort
@@ -242,4 +245,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0141-linked-list-cycle) |
 | [0202-happy-number](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0202-happy-number) |
+## Greedy
+|  |
+| ------- |
+| [0561-array-partition](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0561-array-partition) |
 <!---LeetCode Topics End-->
