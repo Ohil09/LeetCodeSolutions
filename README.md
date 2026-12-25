@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0414-third-maximum-number) |
 | [0561-array-partition](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0561-array-partition) |
 | [0575-distribute-candies](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0575-distribute-candies) |
+| [0867-transpose-matrix](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0867-transpose-matrix) |
 | [1051-height-checker](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1051-height-checker) |
 | [1089-duplicate-zeros](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1089-duplicate-zeros) |
 | [1122-relative-sort-array](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1122-relative-sort-array) |
@@ -142,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0067-add-binary) |
+| [0867-transpose-matrix](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0867-transpose-matrix) |
 ## Binary Search
 |  |
 | ------- |
@@ -251,4 +253,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0561-array-partition](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0561-array-partition) |
+## Matrix
+|  |
+| ------- |
+| [0867-transpose-matrix](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0867-transpose-matrix) |
 <!---LeetCode Topics End-->
