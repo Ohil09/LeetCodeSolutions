@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1122-relative-sort-array](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1122-relative-sort-array) |
 | [1184-distance-between-bus-stops](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1184-distance-between-bus-stops) |
 | [1207-unique-number-of-occurrences](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1207-unique-number-of-occurrences) |
+| [1470-shuffle-the-array](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1929-concatenation-of-array) |
 | [2678-number-of-senior-citizens](https://github.com/Ohil09/LeetCodeSolutions/tree/master/2678-number-of-senior-citizens) |
 ## Hash Table
