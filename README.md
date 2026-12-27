@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0414-third-maximum-number) |
+| [0485-max-consecutive-ones](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0485-max-consecutive-ones) |
 | [0561-array-partition](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0561-array-partition) |
 | [0575-distribute-candies](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0575-distribute-candies) |
 | [0867-transpose-matrix](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0867-transpose-matrix) |
