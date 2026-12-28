@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0485-max-consecutive-ones) |
 | [0561-array-partition](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0561-array-partition) |
 | [0575-distribute-candies](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0575-distribute-candies) |
+| [0645-set-mismatch](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0645-set-mismatch) |
 | [0867-transpose-matrix](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0867-transpose-matrix) |
 | [1051-height-checker](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1051-height-checker) |
 | [1089-duplicate-zeros](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1089-duplicate-zeros) |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0575-distribute-candies](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0575-distribute-candies) |
+| [0645-set-mismatch](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0645-set-mismatch) |
 | [1122-relative-sort-array](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1122-relative-sort-array) |
 | [1207-unique-number-of-occurrences](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1207-unique-number-of-occurrences) |
 ## Linked List
@@ -142,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0136-single-number) |
 | [0190-reverse-bits](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0190-reverse-bits) |
 | [0268-missing-number](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0268-missing-number) |
+| [0645-set-mismatch](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0645-set-mismatch) |
 ## Simulation
 |  |
 | ------- |
@@ -179,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0414-third-maximum-number) |
 | [0561-array-partition](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0561-array-partition) |
+| [0645-set-mismatch](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0645-set-mismatch) |
 | [1051-height-checker](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1122-relative-sort-array) |
 ## Stack
