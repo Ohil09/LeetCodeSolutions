@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1122-relative-sort-array](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1122-relative-sort-array) |
 | [1184-distance-between-bus-stops](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1184-distance-between-bus-stops) |
 | [1207-unique-number-of-occurrences](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1207-unique-number-of-occurrences) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1470-shuffle-the-array](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1929-concatenation-of-array) |
 | [2678-number-of-senior-citizens](https://github.com/Ohil09/LeetCodeSolutions/tree/master/2678-number-of-senior-citizens) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0645-set-mismatch](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0645-set-mismatch) |
 | [1122-relative-sort-array](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1122-relative-sort-array) |
 | [1207-unique-number-of-occurrences](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1207-unique-number-of-occurrences) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Linked List
 |  |
 | ------- |
@@ -185,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0645-set-mismatch](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0645-set-mismatch) |
 | [1051-height-checker](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1122-relative-sort-array) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Stack
 |  |
 | ------- |
@@ -243,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0561-array-partition) |
 | [1051-height-checker](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1122-relative-sort-array) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Bubble Sort
 |  |
 | ------- |
