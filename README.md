@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1184-distance-between-bus-stops](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1184-distance-between-bus-stops) |
 | [1207-unique-number-of-occurrences](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1207-unique-number-of-occurrences) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1441-build-an-array-with-stack-operations](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1441-build-an-array-with-stack-operations) |
 | [1470-shuffle-the-array](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1929-concatenation-of-array) |
 | [2678-number-of-senior-citizens](https://github.com/Ohil09/LeetCodeSolutions/tree/master/2678-number-of-senior-citizens) |
@@ -154,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0067-add-binary](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0067-add-binary) |
 | [0867-transpose-matrix](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0867-transpose-matrix) |
+| [1441-build-an-array-with-stack-operations](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1441-build-an-array-with-stack-operations) |
 | [1929-concatenation-of-array](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1929-concatenation-of-array) |
 ## Binary Search
 |  |
@@ -194,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0020-valid-parentheses) |
+| [1441-build-an-array-with-stack-operations](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1441-build-an-array-with-stack-operations) |
 ## Bracket Sequences
 |  |
 | ------- |
