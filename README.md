@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0136-single-number) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0169-majority-element](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0169-majority-element) |
 | [0219-contains-duplicate-ii](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0219-contains-duplicate-ii) |
 | [0228-summary-ranges](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0228-summary-ranges) |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0070-climbing-stairs) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0168-excel-sheet-column-title](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0171-excel-sheet-column-number) |
 | [0202-happy-number](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0202-happy-number) |
@@ -196,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0020-valid-parentheses) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Ohil09/LeetCodeSolutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [1441-build-an-array-with-stack-operations](https://github.com/Ohil09/LeetCodeSolutions/tree/master/1441-build-an-array-with-stack-operations) |
 ## Bracket Sequences
 |  |
